@@ -1,0 +1,4 @@
+build_android_*/
+build/
+*.log
+third_party/enn/lib/*.so
